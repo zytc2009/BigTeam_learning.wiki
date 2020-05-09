@@ -1,68 +1,36 @@
-Android知识点
+android知识点整理
 
-一、JAVA篇
+一、管理文档
 
-1、Java基础
+主要是常用的文档操作规范
 
-1）基础知识
+二、Android知识点
 
-2）异常处理
+android知识图谱整理
 
-3）容器
+三、算法
 
-- 推荐页
+开发常用的算法
 
-4）线程
+四、推荐博客和文章
 
-二、Android篇
+五、待整理的资料
 
-1、Android基础
+1、常见面试题
 
-2、gradle使用及优化
+2、还未整理完的资料
 
-1）studio使用优化
+六、团队介绍
 
-（1）优化工具
+     王洪宾
 
-Analyze APK
+     李瑞朋
 
-2）gradle使用及优化
+     王丽云
 
-3、Android高级
+     史守锋
 
-1）studio使用优化
+     马泽佳
 
-5）apk瘦包
-
-4、卡顿优化
-
-     https://juejin.im/post/5e41fb7de51d4526c80e9108#heading-2
-
-1）卡顿优化分析方法与工具
-
-2）自动化卡顿检测方案及优化
-
-5、性能优化
-
-1）启动优化 https://juejin.im/post/5e6f18a951882549422ef333
-
-2）性能优化工具：TraceView、Systrace、调试GPU过度绘制 & GPU呈现模式分析、Hierarchy Viewer、MAT、Memory Monitor & Heap Viewer & Allocation Tracker、LeakCanary、Lint。
-
-6、内存检测和优化
-
-三、第三方sdk原理分析
-
-四、设计模式
-
-1. MVP，MVVM
-
-5 AOP
-
-五、组件化和插件化
-
-1.插件化
-
-	https://blog.csdn.net/hejjunlin/article/details/52258434
-
-2.组件化
+欢迎有兴趣和时间的同学加入，和我们一起学习！！！
 
