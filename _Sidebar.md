@@ -4,7 +4,7 @@
 * [知识整理总项目](https://github.com/zytc2009/Android_learning)
 * [Android学习](https://github.com/zytc2009/Android_learning/blob/master/Android%E6%8A%80%E6%9C%AF%E7%82%B9/SUMMARY.md)   
 
-## 相关项目介绍
+## 相关项目
 * [android开发模板](https://github.com/zytc2009/AppTemplate)
   主要是提供组件化项目模板
 
