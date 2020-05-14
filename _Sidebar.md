@@ -10,5 +10,5 @@
 
 
 ## 关于我们
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [关于我们](https://github.com/zytc2009/Android_learning/blob/master/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BB%AC/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BB%AC.md)
 
